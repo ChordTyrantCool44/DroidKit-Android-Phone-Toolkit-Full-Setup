@@ -1,0 +1,21 @@
+{
+  "repo": "droidkit-android-phone-toolkit-full-setup",
+  "product": "DroidKit Android Phone Toolkit Full",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://mylunora.art",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "droidkit-android-phone-toolkit",
+    "droidkit-android-phone-toolkit-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art",
+  "product_title": "DroidKit Android Phone Toolkit Full Setup"
+}
